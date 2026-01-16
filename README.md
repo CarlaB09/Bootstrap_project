@@ -1,7 +1,7 @@
 # Bootstrap Project
 A responsive web application built with Bootstrap 4 that displays current movie showtimes, descriptions, and ticket availability. This project demonstrates how to use front-end frameworks to create a modern, user-friendly interface for media-based content.
 
-[Live page link](xxx)
+[Live page link](https://carlab09.github.io/Bootstrap_project/)
 
 #### 🛠️Technologies used:
 * HTML
